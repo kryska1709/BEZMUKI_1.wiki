@@ -112,9 +112,9 @@
 
 ## Системное тестирование
 
-<img src="https://github.com/user-attachments/assets/fc1e8e0d-6d58-481d-9767-173060f133d0" width="800" height="600">
+<img src="https://github.com/user-attachments/assets/fc1e8e0d-6d58-481d-9767-173060f133d0" width="600" height="400">
 
-<img src="https://github.com/user-attachments/assets/4cb260c1-2875-4529-bd6e-c4f309bd399f" width="800" height="600">
+<img src="https://github.com/user-attachments/assets/4cb260c1-2875-4529-bd6e-c4f309bd399f" width="600" height="400">
 
 # Заключение
 В процессе разработки проекта была изучена предметная область, выполнен анализ требований, создан и протестирован программный продукт, разработано руководство пользователя.
