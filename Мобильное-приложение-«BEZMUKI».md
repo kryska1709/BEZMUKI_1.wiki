@@ -31,26 +31,19 @@
 Для разработки приложения использовался язык программирования Java, среда разработки Android Studio и база данных Firebase
 # Макеты приложения
 ## окно регистрации
-![image](https://github.com/user-attachments/assets/8cb63588-11bd-470d-b308-d6dae90c57a4)
-
+<img src="https://github.com/user-attachments/assets/8cb63588-11bd-470d-b308-d6dae90c57a4" width="300" height="600">
 ## окно авторизации
-![image](https://github.com/user-attachments/assets/69117e9b-76f5-4506-95fe-f13c0ddc628d)
-
+<img src="https://github.com/user-attachments/assets/69117e9b-76f5-4506-95fe-f13c0ddc628d" width="300" height="600">
 ## главное окно
-![image](https://github.com/user-attachments/assets/a2a3d8b0-e544-42b1-8007-056ae6548884)
-
+<img src="https://github.com/user-attachments/assets/a2a3d8b0-e544-42b1-8007-056ae6548884" width="300" height="600">
 ## окно с детальной информацией о блюде
-![image](https://github.com/user-attachments/assets/3505f736-d48f-4466-a269-f98cbc44749f)
-
+<img src="https://github.com/user-attachments/assets/3505f736-d48f-4466-a269-f98cbc44749f" width="300" height="600">
 ## окно с информацией о заведении
-![image](https://github.com/user-attachments/assets/54da5453-91ed-49ba-ba73-09f9a8131285)
-
+<img src="https://github.com/user-attachments/assets/54da5453-91ed-49ba-ba73-09f9a8131285" width="300" height="600">
 ## окно "корзина"
-![image](https://github.com/user-attachments/assets/2a6b2ca8-28b7-4e90-91b9-46df17c76165)
-
+<img src="https://github.com/user-attachments/assets/2a6b2ca8-28b7-4e90-91b9-46df17c76165" width="300" height="600">
 ## окно подтверждения заказа
-![image](https://github.com/user-attachments/assets/5ca1fbbb-b652-4e6a-8688-10018a9b4c15)
-
+<img src="https://github.com/user-attachments/assets/5ca1fbbb-b652-4e6a-8688-10018a9b4c15" width="300" height="600">
 # Код приложения
 
 # Тестирование
@@ -58,14 +51,11 @@
 
 ## Модульное тестирование
 ### Тестирование модуля регистрации
-![image](https://github.com/user-attachments/assets/97092305-48fb-4163-acf6-b026be240185)
-
+<img src="https://github.com/user-attachments/assets/97092305-48fb-4163-acf6-b026be240185" width="300" height="600">
 ### Тестирование модуля авторизации
-![image](https://github.com/user-attachments/assets/5595ba48-c8e8-48bb-9785-0b1fa52ec8e3)
-
+<img src="https://github.com/user-attachments/assets/5595ba48-c8e8-48bb-9785-0b1fa52ec8e3" width="300" height="600">
 ## Интеграционное  тестирование
-![интеграционное тестирование drawio (3)](https://github.com/user-attachments/assets/ea8504b5-f577-41c2-8c6d-f628fa3a4790)
-
+<img src="https://github.com/user-attachments/assets/ea8504b5-f577-41c2-8c6d-f628fa3a4790" width="300" height="600">
 ### Основные тестовые пути
 Т1: 1 → 2 → 4 → 6 → 9
 Т2: 1 → 2 → 4 → 7 → 9
@@ -85,8 +75,8 @@
 Т16: 1 → 2 → 4 → 5 → 8 → 9
 
 ## Системное тестирование
-![image](https://github.com/user-attachments/assets/fc1e8e0d-6d58-481d-9767-173060f133d0)
-![image](https://github.com/user-attachments/assets/4cb260c1-2875-4529-bd6e-c4f309bd399f)
+<img src="https://github.com/user-attachments/assets/fc1e8e0d-6d58-481d-9767-173060f133d0" width="300" height="600">
+<img src="https://github.com/user-attachments/assets/4cb260c1-2875-4529-bd6e-c4f309bd399f" width="300" height="600">
 
 # Заключение
 В процессе разработки проекта была изучена предметная область, выполнен анализ требований, создан и протестирован программный продукт, разработано руководство пользователя.
