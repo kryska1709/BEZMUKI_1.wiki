@@ -58,7 +58,7 @@
 
 <img src="https://github.com/user-attachments/assets/5ca1fbbb-b652-4e6a-8688-10018a9b4c15" width="300" height="600">
 
-# Код приложения
+# [Код приложения](https://github.com/kryska1709/BEZMUKI_1)
 
 # Тестирование
 В ходе работы над проектом было проведено тестирование приложения
@@ -74,7 +74,7 @@
 
 ## Интеграционное  тестирование
 
-<img src="https://github.com/user-attachments/assets/47d9f29d-3bb4-498b-b0c2-2e018169b7b2" width="600" height="600">
+<img src="https://github.com/user-attachments/assets/47d9f29d-3bb4-498b-b0c2-2e018169b7b2" width="700" height="600">
 
 ### Основные тестовые пути
 
@@ -112,9 +112,9 @@
 
 ## Системное тестирование
 
-<img src="https://github.com/user-attachments/assets/fc1e8e0d-6d58-481d-9767-173060f133d0" width="600" height="600">
+<img src="https://github.com/user-attachments/assets/fc1e8e0d-6d58-481d-9767-173060f133d0" width="800" height="600">
 
-<img src="https://github.com/user-attachments/assets/4cb260c1-2875-4529-bd6e-c4f309bd399f" width="600" height="600">
+<img src="https://github.com/user-attachments/assets/4cb260c1-2875-4529-bd6e-c4f309bd399f" width="800" height="600">
 
 # Заключение
 В процессе разработки проекта была изучена предметная область, выполнен анализ требований, создан и протестирован программный продукт, разработано руководство пользователя.
