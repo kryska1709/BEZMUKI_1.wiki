@@ -74,7 +74,7 @@
 
 ## Интеграционное  тестирование
 
-<img src="https://github.com/user-attachments/assets/47d9f29d-3bb4-498b-b0c2-2e018169b7b2" width="700" height="600">
+<img src="https://github.com/user-attachments/assets/47d9f29d-3bb4-498b-b0c2-2e018169b7b2" width="500" height="400">
 
 ### Основные тестовые пути
 
