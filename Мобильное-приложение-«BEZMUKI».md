@@ -66,15 +66,15 @@
 ## Модульное тестирование
 ### Тестирование модуля регистрации
 
-<img src="https://github.com/user-attachments/assets/97092305-48fb-4163-acf6-b026be240185" width="500" height="600">
+<img src="https://github.com/user-attachments/assets/97092305-48fb-4163-acf6-b026be240185" width="600" height="600">
 
 ### Тестирование модуля авторизации
 
-<img src="https://github.com/user-attachments/assets/5595ba48-c8e8-48bb-9785-0b1fa52ec8e3" width="500" height="600">
+<img src="https://github.com/user-attachments/assets/5595ba48-c8e8-48bb-9785-0b1fa52ec8e3" width="600" height="600">
 
 ## Интеграционное  тестирование
 
-<img src="https://github.com/user-attachments/assets/ea8504b5-f577-41c2-8c6d-f628fa3a4790" width="500" height="600">
+<img src="https://github.com/user-attachments/assets/47d9f29d-3bb4-498b-b0c2-2e018169b7b2" width="600" height="600">
 
 ### Основные тестовые пути
 
@@ -112,9 +112,9 @@
 
 ## Системное тестирование
 
-<img src="https://github.com/user-attachments/assets/fc1e8e0d-6d58-481d-9767-173060f133d0" width="300" height="600">
+<img src="https://github.com/user-attachments/assets/fc1e8e0d-6d58-481d-9767-173060f133d0" width="600" height="600">
 
-<img src="https://github.com/user-attachments/assets/4cb260c1-2875-4529-bd6e-c4f309bd399f" width="300" height="600">
+<img src="https://github.com/user-attachments/assets/4cb260c1-2875-4529-bd6e-c4f309bd399f" width="600" height="600">
 
 # Заключение
 В процессе разработки проекта была изучена предметная область, выполнен анализ требований, создан и протестирован программный продукт, разработано руководство пользователя.
