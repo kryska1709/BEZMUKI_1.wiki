@@ -39,7 +39,19 @@
 •	Безопасность данных
 # Диаграмма вариантов использования
 Это один из видов UML-диаграмм, который используется для моделирования функциональных требований системы. Она описывает, как различные пользователи (или актеры) взаимодействуют с системой, а также ситуации (или «варианты использования»), когда они это делают.
-![Bezmuki drawio (5)](https://github.com/user-attachments/assets/eee92e33-a8ea-49d7-9bf0-b884e7a26fd8)
+![Bezmuki drawio (5) drawio (1) drawio](https://github.com/user-attachments/assets/f3591c88-46e2-433a-9d61-0565da501c96)
+
+# Диаграмма классов
+![image](https://github.com/user-attachments/assets/6ad0773b-987e-4be5-b8a8-a62630bb4b0c)
+
+# Диаграмма последовательностей
+![image](https://github.com/user-attachments/assets/ae77ced5-a973-46dd-a1f3-9c64fe58a66e)
+
+
+# Диаграмма компонентов
+![image](https://github.com/user-attachments/assets/1722152f-27d2-432c-9123-e961d729c432)
+
+
 # Средства разработки
 Для разработки приложения использовался язык программирования Java, среда разработки Android Studio и база данных Firebase
 # Макеты приложения
