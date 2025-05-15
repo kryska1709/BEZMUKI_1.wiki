@@ -125,7 +125,8 @@
 
 Тест-кейсы к интеграционному тестированию
 
-img src="https://github.com/user-attachments/assets/1d04b9d0-bc2e-4053-b564-f34e09f20a8" width="800" height="500">
+![image](https://github.com/user-attachments/assets/df4b21b8-6cc4-4002-adaf-1135724fa6b6)
+
 
 ## Системное тестирование
 
